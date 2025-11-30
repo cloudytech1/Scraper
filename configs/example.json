@@ -1,0 +1,45 @@
+{
+  "base_url": "https://example.com/docs",
+  "output_dir": "downloads",
+  "use_browser": true,
+  "browser_type": "playwright",
+  "max_parallel_downloads": 3,
+  "browser": {
+    "headless": true
+  },
+  "rate_limit": {
+    "delay_between_downloads": 0.5
+  },
+  "auth": {
+    "required": false,
+    "method": "playwright",
+    "login_url": "https://example.com/login",
+    "username": "your_username",
+    "password": "your_password",
+    "username_selector": "input[name='username'], input[name='email'], input[type='email']",
+    "password_selector": "input[name='password'], input[type='password']",
+    "submit_selector": "button[type='submit'], input[type='submit']"
+  },
+  "menu_selectors": {
+    "menu_container": ".menu, .navigation, nav",
+    "menu_items": ".menu-item, .nav-item, a[href]"
+  },
+  "document_selectors": {
+    "links": "a[href]",
+    "documents": "a[href*='.pdf'], a[href*='.doc'], a[href*='.html']"
+  },
+  "download_patterns": [
+    ".pdf",
+    ".html",
+    ".htm",
+    ".doc",
+    ".docx",
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".gif",
+    ".txt",
+    ".md"
+  ]
+}
+
